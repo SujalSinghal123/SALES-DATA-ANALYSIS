@@ -1,6 +1,6 @@
 # Sales Data Analysis with Pandas & Matplotlib
 
-This project analyzes a real-world online sales dataset using Python. It focuses on identifying top-selling products and high-value customers through data cleaning, aggregation, and visualization.
+This project analyzes a real-world online sales dataset using Python. It focuses on identifying top-selling products and high-value customers through data cleaning, aggregation, and visualization.fjeijfoie
 
 ---
 
