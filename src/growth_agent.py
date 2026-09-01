@@ -9,13 +9,13 @@ def analyze_growth(df):
     # Calculate revenue after discount
     df["Total Sales"] = (
         df["Quantity"]
-        * df["Unit Price"]
+        * df["UnitPrice"]
         * (1 - df["Discount"])
     )
 
     # Product-wise revenue
     product_sales = (
-        df.groupby("Product")["Total Sales"]
+        df.groupby("Description")["Total Sales"]
         .sum()
         .sort_values(ascending=False)
     )
