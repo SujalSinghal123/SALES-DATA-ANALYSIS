@@ -14,8 +14,7 @@ st.write(
     "revenue growth, upsell and cross-sell opportunities."
 )
 
-df = pd.read_csv("DATASET/sales_data.csv")
-
+df = pd.read_csv("DATASET/online_sales_dataset.csv")
 opportunities = analyze_growth(df)
 
 st.subheader("🚀 Growth Opportunities")
