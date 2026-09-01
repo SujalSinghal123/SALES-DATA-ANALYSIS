@@ -1,29 +1,41 @@
 def generate_recommendation(product, sales):
     """
-    Generate a growth recommendation based on product sales.
+    Generate an actionable commerce growth recommendation.
     """
+
+    sales = float(sales)
 
     if sales > 50000:
         priority = "HIGH"
-        action = "Create an upsell and cross-sell campaign"
+        action = "Launch an upsell and cross-sell campaign"
+        reason = "This product has strong revenue performance and high growth potential."
+        potential_revenue = sales * 0.15
+
     elif sales > 20000:
         priority = "MEDIUM"
-        action = "Recommend complementary products"
+        action = "Create a complementary product bundle"
+        reason = "This product has consistent sales and can benefit from cross-selling."
+        potential_revenue = sales * 0.10
+
     else:
         priority = "LOW"
         action = "Test a targeted promotional offer"
+        reason = "A targeted promotion can help improve product demand."
+        potential_revenue = sales * 0.05
 
     return {
         "product": product,
-        "sales": round(float(sales), 2),
+        "sales": round(sales, 2),
         "priority": priority,
-        "action": action
+        "action": action,
+        "reason": reason,
+        "potential_revenue": round(potential_revenue, 2)
     }
 
 
 def generate_growth_strategy(opportunities):
     """
-    Generate a complete growth strategy from identified opportunities.
+    Convert growth opportunities into actionable merchant strategies.
     """
 
     strategy = []
@@ -33,6 +45,7 @@ def generate_growth_strategy(opportunities):
             item["product"],
             item["sales"]
         )
+
         strategy.append(recommendation)
 
     return strategy
